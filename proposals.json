@@ -943,7 +943,7 @@
         "height": 635
       }
     ],
-    "priority_score": 54,
+    "priority_score": 53,
     "priority_label": "Medium",
     "priority_reason": "Account setup blocks access · 2 source reports",
     "priority_components": {
@@ -991,8 +991,8 @@
         "height": 635
       }
     ],
-    "priority_score": 40,
-    "priority_label": "Medium",
+    "priority_score": 39,
+    "priority_label": "Watch",
     "priority_reason": "A requested action stops at a handoff",
     "priority_components": {
       "severity": 20.0,
