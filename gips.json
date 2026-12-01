@@ -188,24 +188,6 @@
     "images": []
   },
   {
-    "id": "GIP-20",
-    "number": 20,
-    "title": "Investigate: Confusing UI/UX on Grok: unclear sign-in state and Grok Bot vs. upsell",
-    "fix": "Reproduce the reported behavior, identify the failing step, and add a regression check with the repair.",
-    "metric": "Successful completion of the reported task",
-    "created_at": "2026-11-12T22:19:41Z",
-    "updated_at": "2026-11-12T19:42:09Z",
-    "priority_score": 42.0,
-    "priority_label": "Medium",
-    "priority_reason": "New product issue",
-    "evidence": [
-      "rpt_JB0XePzLRgnQ2zPRv8WKDQ"
-    ],
-    "images": [
-      "evidence/rpt_JB0XePzLRgnQ2zPRv8WKDQ.jpg"
-    ]
-  },
-  {
     "id": "GIP-16",
     "number": 16,
     "title": "Close the desktop–mobile gaps.",
@@ -220,6 +202,24 @@
       "rpt_aM5b1YMDug07my2KI1AMmQ"
     ],
     "images": []
+  },
+  {
+    "id": "GIP-20",
+    "number": 20,
+    "title": "Investigate: Confusing UI/UX on Grok: unclear sign-in state and Grok Bot vs. upsell",
+    "fix": "Reproduce the reported behavior, identify the failing step, and add a regression check with the repair.",
+    "metric": "Successful completion of the reported task",
+    "created_at": "2026-11-12T22:19:41Z",
+    "updated_at": "2026-11-12T19:42:09Z",
+    "priority_score": 41.0,
+    "priority_label": "Medium",
+    "priority_reason": "New product issue",
+    "evidence": [
+      "rpt_JB0XePzLRgnQ2zPRv8WKDQ"
+    ],
+    "images": [
+      "evidence/rpt_JB0XePzLRgnQ2zPRv8WKDQ.jpg"
+    ]
   },
   {
     "id": "GIP-18",
