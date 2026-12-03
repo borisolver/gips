@@ -991,7 +991,7 @@
         "height": 635
       }
     ],
-    "priority_score": 37,
+    "priority_score": 36,
     "priority_label": "Watch",
     "priority_reason": "A requested action stops at a handoff",
     "priority_components": {
