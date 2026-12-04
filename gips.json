@@ -288,7 +288,7 @@
     "metric": "Completed posting requests",
     "created_at": "2026-11-06T13:00:28Z",
     "updated_at": "2026-11-05T09:19:37Z",
-    "priority_score": 36.0,
+    "priority_score": 35.0,
     "priority_label": "Watch",
     "priority_reason": "A requested action stops at a handoff",
     "evidence": [
