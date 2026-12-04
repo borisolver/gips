@@ -59,26 +59,6 @@
     "images": []
   },
   {
-    "id": "GIP-17",
-    "number": 17,
-    "title": "Make X-to-Grok setup work in one flow.",
-    "fix": "Carry the signed-in account through one clear linking step, preserve progress, and recover from setup errors.",
-    "metric": "Successful account setup",
-    "created_at": "2026-11-06T13:00:28Z",
-    "updated_at": "2026-11-05T09:16:00Z",
-    "priority_score": 50.0,
-    "priority_label": "Medium",
-    "priority_reason": "Account setup blocks access · 2 source reports",
-    "evidence": [
-      "rpt_gWNCLC-jjDFcZuo2kdwmoA",
-      "rpt_M2Yeoz3lw9RjcXR_X3aFCg"
-    ],
-    "images": [
-      "evidence/rpt_gWNCLC-jjDFcZuo2kdwmoA.jpg",
-      "evidence/rpt_M2Yeoz3lw9RjcXR_X3aFCg.jpg"
-    ]
-  },
-  {
     "id": "GIP-08",
     "number": 8,
     "title": "Turn complaints into tracked fixes.",
@@ -94,6 +74,26 @@
       "rpt_JnLFMp4k3npMFy96OG4Djg"
     ],
     "images": []
+  },
+  {
+    "id": "GIP-17",
+    "number": 17,
+    "title": "Make X-to-Grok setup work in one flow.",
+    "fix": "Carry the signed-in account through one clear linking step, preserve progress, and recover from setup errors.",
+    "metric": "Successful account setup",
+    "created_at": "2026-11-06T13:00:28Z",
+    "updated_at": "2026-11-05T09:16:00Z",
+    "priority_score": 49.0,
+    "priority_label": "Medium",
+    "priority_reason": "Account setup blocks access · 2 source reports",
+    "evidence": [
+      "rpt_gWNCLC-jjDFcZuo2kdwmoA",
+      "rpt_M2Yeoz3lw9RjcXR_X3aFCg"
+    ],
+    "images": [
+      "evidence/rpt_gWNCLC-jjDFcZuo2kdwmoA.jpg",
+      "evidence/rpt_M2Yeoz3lw9RjcXR_X3aFCg.jpg"
+    ]
   },
   {
     "id": "GIP-11",
