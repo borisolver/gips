@@ -1044,7 +1044,7 @@
     "priority_reason": "Unclear product roles create friction",
     "priority_components": {
       "severity": 15.0,
-      "freshness": 0.0,
+      "freshness": 0,
       "firsthand": 3,
       "image": 5,
       "support": 0
