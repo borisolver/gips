@@ -948,7 +948,7 @@
     "priority_reason": "Account setup blocks access · 2 source reports",
     "priority_components": {
       "severity": 30.0,
-      "freshness": 0.0,
+      "freshness": 0,
       "firsthand": 10,
       "image": 5,
       "support": 4
@@ -996,7 +996,7 @@
     "priority_reason": "A requested action stops at a handoff",
     "priority_components": {
       "severity": 20.0,
-      "freshness": 0.0,
+      "freshness": 0,
       "firsthand": 10,
       "image": 5,
       "support": 0
