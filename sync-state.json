@@ -65,7 +65,7 @@
   "schema_version": 1,
   "feed_cutoff": "2026-11-05T00:00:00Z",
   "next_number": 21,
-  "last_successful_sync": "2026-12-05T13:40:43Z",
+  "last_successful_sync": "2026-12-05T13:50:51Z",
   "newest_report_at": "2026-11-12T19:42:09Z",
   "source_inventory_count": 310,
   "proposal_count": 20,
@@ -73,5 +73,5 @@
   "update_interval_minutes": 5,
   "pending_reports": [],
   "image_count": 19,
-  "version": "cf4f9470b54432b2"
+  "version": "235f280f364ddbd5"
 }
